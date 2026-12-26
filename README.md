@@ -15,6 +15,6 @@ My interests include applied machine learning, statistical analysis, model evalu
 ## Selected projects
 - [Logistic Regression from Scratch](https://github.com/vx0o/logistic-regresion)
 - [PyTorch Learning Projects](https://github.com/vx0o/pytorch)
-- [Wholesale Database Design](https://github.com/vx0o/wholesale-company-database)
+- [FreshCrate Database]
 
 Currently seeking data science and AI internship opportunities in the Netherlands for Summer 2027.
